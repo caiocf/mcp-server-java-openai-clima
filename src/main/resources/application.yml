@@ -1,0 +1,12 @@
+# Using spring-ai-starter-mcp-server-webflux
+spring:
+  ai:
+    mcp:
+      server:
+        name: webflux-mcp-server
+        version: 1.0.0
+        protocol: sse
+        stdio: false
+
+  main:
+    banner-mode: off
